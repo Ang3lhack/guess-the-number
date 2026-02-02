@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego: Adivina el Número</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1>🎮 Adivina el Número</h1>
+            <p class="instructions">Hemos seleccionado un número aleatorio entre <strong>1 y 100</strong>. Tienes <strong>10 intentos</strong> para adivinarlo. Te daremos pistas después de cada intento.</p>
+        </header>
+
+        <div class="form-section">
+            <label for="guessField">Ingresa tu número:</label>
+            <div class="input-group">
+                <input type="number" id="guessField" min="1" max="100" class="guessField" placeholder="#">
+                <button type="submit" id="guessSubmit" class="guessSubmit">Probar suerte</button>
+            </div>
+        </div>
+
+        <div class="resultParas">
+            <p class="guesses"></p>
+            <p class="lastResult"></p>
+            <p class="lowOrHi"></p>
+        </div>
+
+        <div id="reset-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
